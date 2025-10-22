@@ -19,20 +19,14 @@ Flask API running on ECS Fargate with Terraform.
 
 ## Quick Deploy
 
-```bash
-# 1. Configure Terraform
-cd infra
-cp terraform.tfvars.example terraform.tfvars
-# Edit terraform.tfvars with your values
+# 1. 
 
 # 2. Deploy infrastructure
 terraform init
 terraform plan
 terraform apply
 
-# 3. Build and push image
-cd ..
-./scripts/build-and-push.sh 1.0.0
+# 3.
 
 # 4. Update terraform.tfvars with your ECR image URL, then:
 cd infra
