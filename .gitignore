@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+.Python
+MANIFEST
+.venv
+venv/
+ENV/
+env/
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+tfplan
+
+# Security
+.env
+*.pem
+*.key
+secrets.yml
+# Docker
+.dockerignore
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
